@@ -18,4 +18,7 @@ describe("Totalizador", () => {
   it("mostrar la tasa de impuestos de Nevada", () => {
     expect(obtenerImpuesto("Nevada")).toEqual(8);
   });
+    it("mostrar la tasa de cualquier estado", () => {
+    expect(obtenerImpuesto("Texas")).toEqual(6.25);
+  });
 });
