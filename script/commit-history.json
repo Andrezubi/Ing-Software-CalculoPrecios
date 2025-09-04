@@ -57,16 +57,35 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "ec4f44c04eb7d4ad842027b9354be33cbd2b14f9",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-04T13:40:39.000Z",
       "message": "feat: multiplica cualquier preciop por cualquier cantidad",
-      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/ec4f44c04eb7d4ad842027b9354be33cbd2b14f9"
     },
     "stats": {
       "total": 9,
       "additions": 6,
+      "deletions": 3,
+      "date": "2025-09-04"
+    },
+    "coverage": 100,
+    "test_count": 5,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-04T13:44:57.000Z",
+      "message": "feat: muestra el precio neto",
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+    },
+    "stats": {
+      "total": 7,
+      "additions": 4,
       "deletions": 3,
       "date": "2025-09-04"
     },
