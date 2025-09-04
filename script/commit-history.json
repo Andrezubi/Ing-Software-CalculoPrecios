@@ -38,12 +38,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "3b47b31e89763fc624993578cb3f5e2fee94673f",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-04T13:37:43.000Z",
       "message": "feat: muestra precio y test de obtenere el Neto",
-      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/3b47b31e89763fc624993578cb3f5e2fee94673f"
     },
     "stats": {
       "total": 16,
@@ -53,6 +53,25 @@
     },
     "coverage": 100,
     "test_count": 4,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-04T13:40:39.000Z",
+      "message": "feat: multiplica cualquier preciop por cualquier cantidad",
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+    },
+    "stats": {
+      "total": 9,
+      "additions": 6,
+      "deletions": 3,
+      "date": "2025-09-04"
+    },
+    "coverage": 100,
+    "test_count": 5,
     "failed_tests": 0,
     "conclusion": "success"
   }

@@ -7,6 +7,9 @@ describe("Totalizador", () => {
     expect(mostrarCantidad(10)).toEqual(10);
   });
     it("multiplicar el precio por la cantidad de items", () => {
-    expect(obtenerNeto(10*15)).toEqual(150);
+    expect(obtenerNeto(10,15)).toEqual(150);
+  });
+  it("multiplicar el cualquier precio por cualquier cantidad de items", () => {
+    expect(obtenerNeto(7,4.5)).toEqual(31.5);
   });
 });
