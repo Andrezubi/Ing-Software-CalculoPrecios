@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "829cc82769fb5f6c86fb335165847ee883e05cd0",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-04T14:08:13.000Z",
       "message": "feat: tasa de impuestos de utah",
-      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/829cc82769fb5f6c86fb335165847ee883e05cd0"
     },
     "stats": {
       "total": 20,
@@ -129,6 +129,25 @@
     },
     "coverage": 100,
     "test_count": 6,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-04T14:13:53.000Z",
+      "message": "muestra la tasa de impuesto de nevada",
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+    },
+    "stats": {
+      "total": 14,
+      "additions": 12,
+      "deletions": 2,
+      "date": "2025-09-04"
+    },
+    "coverage": 100,
+    "test_count": 7,
     "failed_tests": 0,
     "conclusion": "success"
   }

@@ -12,7 +12,10 @@ describe("Totalizador", () => {
   it("multiplicar el cualquier precio por cualquier cantidad de items", () => {
     expect(obtenerNeto(7,4.5)).toEqual(31.5);
   });
-    it("mostar la tasa de impuestos de Utah", () => {
+    it("mostrar la tasa de impuestos de Utah", () => {
     expect(obtenerImpuesto("Utah")).toEqual(6.65);
+  });
+  it("mostrar la tasa de impuestos de Nevada", () => {
+    expect(obtenerImpuesto("Nevada")).toEqual(8);
   });
 });
