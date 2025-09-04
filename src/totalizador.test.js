@@ -12,4 +12,5 @@ describe("Totalizador", () => {
   it("multiplicar el cualquier precio por cualquier cantidad de items", () => {
     expect(obtenerNeto(7,4.5)).toEqual(31.5);
   });
+  
 });
