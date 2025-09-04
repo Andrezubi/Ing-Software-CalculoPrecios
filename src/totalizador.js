@@ -1,3 +1,3 @@
-export function totalizar(){
-    return 4;
+export function mostrarCantidad(cant){
+    return cant;
 }

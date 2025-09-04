@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "4773af305074ed05c0e60bbca90828a75fb8096b",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-04T13:11:33.000Z",
       "message": "feat: totalizador devuelve el numero ingresado",
-      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/4773af305074ed05c0e60bbca90828a75fb8096b"
     },
     "stats": {
       "total": 19,
@@ -15,6 +15,25 @@
     },
     "coverage": 100,
     "test_count": 2,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-04T13:26:15.000Z",
+      "message": "feat:Muestra la cantidad de items ingresados",
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+    },
+    "stats": {
+      "total": 32,
+      "additions": 16,
+      "deletions": 16,
+      "date": "2025-09-04"
+    },
+    "coverage": 100,
+    "test_count": 3,
     "failed_tests": 0,
     "conclusion": "success"
   }
