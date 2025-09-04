@@ -19,12 +19,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "54706b5fc115b8d56bad575b9fbae4477c2c59e3",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-04T13:26:15.000Z",
       "message": "feat:Muestra la cantidad de items ingresados",
-      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/54706b5fc115b8d56bad575b9fbae4477c2c59e3"
     },
     "stats": {
       "total": 32,
@@ -34,6 +34,25 @@
     },
     "coverage": 100,
     "test_count": 3,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-04T13:37:43.000Z",
+      "message": "feat: muestra precio y test de obtenere el Neto",
+      "url": "https://github.com/Andrezubi/Ing-Software-CalculoPrecios/commit/HEAD"
+    },
+    "stats": {
+      "total": 16,
+      "additions": 13,
+      "deletions": 3,
+      "date": "2025-09-04"
+    },
+    "coverage": 100,
+    "test_count": 4,
     "failed_tests": 0,
     "conclusion": "success"
   }

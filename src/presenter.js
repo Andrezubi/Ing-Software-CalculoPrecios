@@ -1,6 +1,8 @@
 import { mostrarCantidad } from "./totalizador";
 
 const first = document.querySelector("#cantidad");
+
+const second = document.querySelector("#precio");
 const form = document.querySelector("#totalizador-form");
 const div = document.querySelector("#resultado-div");
 
@@ -8,6 +10,7 @@ form.addEventListener("submit", (event) => {
   event.preventDefault();
 
   const firstNumber = Number.parseInt(first.value);
+  const secondNumber = Number.parseFloat(second.value);
 
-  div.innerHTML = "<p>" + mostrarCantidad(firstNumber) + "</p>";
+  div.innerHTML = "<p>Cantidad de Items:" + mostrarCantidad(firstNumber) + "</p> <p> Precio por Item:"+mostrarCantidad(secondNumber);
 });
